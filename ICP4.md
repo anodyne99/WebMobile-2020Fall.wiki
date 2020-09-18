@@ -10,6 +10,8 @@ Coded to specifications of assignment.
 
 Webpage without hovering
 
+***
+
 ![Screencap of functioning webpage with hover](https://raw.githubusercontent.com/anodyne99/WebMobile-2020Fall/master/2020Fall-Web/Web_Lesson4/documentation/filled%20demo.png)
 
 Webpage while hovering
@@ -22,13 +24,19 @@ Webpage while hovering
 
 Javascript code of github search
 
+***
+
 ![Screencap of functioning search](https://raw.githubusercontent.com/anodyne99/WebMobile-2020Fall/master/2020Fall-Web/Web_Lesson4/documentation/empty%20search.png)
 
 Idle at start
 
+***
+
 ![Screencap of invalid search](https://raw.githubusercontent.com/anodyne99/WebMobile-2020Fall/master/2020Fall-Web/Web_Lesson4/documentation/Invalid%20search.png)
 
 What it shows when the user isn't found
+
+***
 
 ![Screencap of valid search](https://raw.githubusercontent.com/anodyne99/WebMobile-2020Fall/master/2020Fall-Web/Web_Lesson4/documentation/mesearch.png)
 
