@@ -28,7 +28,7 @@ Screen after successful user deletion
 
 ![](https://raw.githubusercontent.com/anodyne99/WebMobile-2020Fall/master/2020Fall-Mobile/Mobile_Lesson5/documentation/FireBase%20Code.png)
 
-Implementation code for update and delete user functions
+Implementation code for logout and delete user functions
 
 ***
 
