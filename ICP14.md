@@ -30,3 +30,4 @@ Code for the date selection
 ![](https://raw.githubusercontent.com/anodyne99/WebMobile-2020Fall/master/2020Fall-Mobile/Mobile_Lesson7/documentation/insert%20code.png)
 
 Code for event insertion handoff
+***
